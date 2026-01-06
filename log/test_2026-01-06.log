@@ -1,0 +1,204 @@
+2026-01-06 20:03:28,182 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:03:28,360 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:03:28,381 - web_automation - INFO - test_data.py:19 - 成功加载测试数据目录: /Users/seth/My-Web-UI-Automation-Framework/test_datas
+2026-01-06 20:03:28,383 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:03:28,391 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:03:28,392 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:03:28,401 - web_automation - INFO - test_data.py:19 - 成功加载测试数据目录: /Users/seth/My-Web-UI-Automation-Framework/test_datas
+2026-01-06 20:03:28,407 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:03:28,407 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:03:28,410 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:03:28,410 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:03:28,475 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:03:28,476 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:03:28,486 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:04:09,497 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:04:09,522 - web_automation - INFO - test_data.py:19 - 成功加载测试数据目录: /Users/seth/My-Web-UI-Automation-Framework/test_datas
+2026-01-06 20:04:09,532 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:04:09,532 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:04:09,534 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:04:09,616 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:04:09,636 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:08:02,921 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:08:03,090 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:08:03,111 - web_automation - INFO - test_data.py:19 - 成功加载测试数据目录: /Users/seth/My-Web-UI-Automation-Framework/test_datas
+2026-01-06 20:08:03,113 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:08:03,122 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:08:03,122 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:08:03,132 - web_automation - INFO - test_data.py:19 - 成功加载测试数据目录: /Users/seth/My-Web-UI-Automation-Framework/test_datas
+2026-01-06 20:08:03,137 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:08:03,137 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:08:03,140 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:08:03,140 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:08:03,212 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:08:03,212 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:08:03,222 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:17:27,589 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:17:27,614 - web_automation - INFO - test_data.py:19 - 成功加载测试数据目录: /Users/seth/My-Web-UI-Automation-Framework/test_datas
+2026-01-06 20:17:27,625 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:17:27,626 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:32:28,033 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:32:28,235 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:32:28,267 - web_automation - INFO - test_data.py:19 - 成功加载测试数据目录: /Users/seth/My-Web-UI-Automation-Framework/test_datas
+2026-01-06 20:32:28,270 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:32:28,277 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:32:28,278 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:32:28,290 - web_automation - INFO - test_data.py:19 - 成功加载测试数据目录: /Users/seth/My-Web-UI-Automation-Framework/test_datas
+2026-01-06 20:32:28,295 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:32:28,296 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:32:28,298 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:32:28,298 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:32:28,327 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:32:28,327 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:32:28,339 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:40:50,639 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:40:50,803 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:40:50,825 - web_automation - INFO - test_data.py:19 - 成功加载测试数据目录: /Users/seth/My-Web-UI-Automation-Framework/test_datas
+2026-01-06 20:40:50,827 - web_automation - INFO - logger.py:79 - 日志初始化完成
+2026-01-06 20:40:50,835 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:40:50,835 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:40:50,846 - web_automation - INFO - test_data.py:19 - 成功加载测试数据目录: /Users/seth/My-Web-UI-Automation-Framework/test_datas
+2026-01-06 20:40:50,851 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:40:50,852 - web_automation - INFO - test_data.py:143 - 找到测试用例数据
+2026-01-06 20:40:50,854 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:40:50,854 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:40:52,748 - web_automation - INFO - conftest.py:38 - chrome 浏览器驱动初始化完成
+2026-01-06 20:40:52,785 - web_automation - INFO - conftest.py:38 - chrome 浏览器驱动初始化完成
+2026-01-06 20:40:52,826 - web_automation - INFO - base_page.py:86 - 打开页面：http://localhost:1024/login?redirect=%2Findex
+2026-01-06 20:40:53,170 - web_automation - INFO - base_page.py:86 - 打开页面：http://localhost:1024/login?redirect=%2Findex
+2026-01-06 20:40:53,174 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:40:53,182 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='账号']")
+2026-01-06 20:40:53,224 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:40:53,232 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='账号']")
+2026-01-06 20:40:53,272 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='账号']")中输入文本：admin
+2026-01-06 20:40:53,277 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='密码']")
+2026-01-06 20:40:53,304 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='账号']")中输入文本：admin
+2026-01-06 20:40:53,308 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='密码']")
+2026-01-06 20:40:53,339 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='密码']")中输入文本：admin123
+2026-01-06 20:40:53,339 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='密码']")中输入文本：admin123
+2026-01-06 20:40:53,371 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//button[@class='el-button el-button--primary el-button--medium']")
+2026-01-06 20:40:53,371 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//button[@class='el-button el-button--primary el-button--medium']")
+2026-01-06 20:40:53,373 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:40:53,375 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:40:54,378 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:40:54,380 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:40:54,385 - web_automation - INFO - base_page.py:261 - 当前页面URL：http://localhost:1024/index
+2026-01-06 20:40:54,386 - web_automation - INFO - base_page.py:261 - 当前页面URL：http://localhost:1024/index
+2026-01-06 20:40:54,432 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//span[contains(text(),'系统监控')]")
+2026-01-06 20:40:54,432 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//span[contains(text(),'系统管理')]")
+2026-01-06 20:40:54,438 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//span[contains(text(),'系统管理')]/../..")
+2026-01-06 20:40:54,438 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//span[contains(text(),'系统监控')]/../..")
+2026-01-06 20:40:54,441 - web_automation - INFO - base_page.py:183 - 成功获取元素('xpath', "//span[contains(text(),'系统监控')]/../..")的class属性值：el-submenu is-opened
+2026-01-06 20:40:54,441 - web_automation - INFO - base_page.py:183 - 成功获取元素('xpath', "//span[contains(text(),'系统管理')]/../..")的class属性值：el-submenu is-opened
+2026-01-06 20:40:55,446 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:40:55,446 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:40:55,446 - web_automation - INFO - assertions.py:46 - 断言成功: el-submenu is-opened 包含 is-opened
+2026-01-06 20:40:55,446 - web_automation - INFO - assertions.py:46 - 断言成功: el-submenu is-opened 包含 is-opened
+2026-01-06 20:40:55,494 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//span[contains(text(),'系统监控')]")
+2026-01-06 20:40:55,494 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//span[contains(text(),'系统管理')]")
+2026-01-06 20:40:55,498 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//span[contains(text(),'系统管理')]/../..")
+2026-01-06 20:40:55,498 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//span[contains(text(),'系统监控')]/../..")
+2026-01-06 20:40:55,500 - web_automation - INFO - base_page.py:183 - 成功获取元素('xpath', "//span[contains(text(),'系统监控')]/../..")的class属性值：el-submenu
+2026-01-06 20:40:55,500 - web_automation - INFO - base_page.py:183 - 成功获取元素('xpath', "//span[contains(text(),'系统管理')]/../..")的class属性值：el-submenu
+2026-01-06 20:40:56,505 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:40:56,505 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:40:56,506 - web_automation - INFO - assertions.py:61 - 断言成功: el-submenu 不包含 is-opened
+2026-01-06 20:40:56,507 - web_automation - INFO - assertions.py:61 - 断言成功: el-submenu 不包含 is-opened
+2026-01-06 20:40:56,519 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//span[contains(text(),'系统监控')]/../..")
+2026-01-06 20:40:56,523 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//span[contains(text(),'系统监控')]/../..")
+2026-01-06 20:40:56,523 - web_automation - INFO - base_page.py:183 - 成功获取元素('xpath', "//span[contains(text(),'系统监控')]/../..")的class属性值：el-submenu
+2026-01-06 20:40:56,527 - web_automation - INFO - base_page.py:183 - 成功获取元素('xpath', "//span[contains(text(),'系统监控')]/../..")的class属性值：el-submenu
+2026-01-06 20:40:56,556 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//span[contains(text(),'系统监控')]")
+2026-01-06 20:40:56,561 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//span[contains(text(),'系统监控')]")
+2026-01-06 20:40:57,120 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//span[contains(text(),'在线用户')]")
+2026-01-06 20:40:57,121 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//a[@href='/monitor/job']//li[@role='menuitem']")
+2026-01-06 20:40:58,125 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:40:58,127 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:40:58,130 - web_automation - INFO - base_page.py:261 - 当前页面URL：http://localhost:1024/monitor/online
+2026-01-06 20:40:58,130 - web_automation - INFO - base_page.py:261 - 当前页面URL：http://localhost:1024/monitor/job
+2026-01-06 20:40:58,131 - web_automation - INFO - assertions.py:14 - 断言成功: /monitor/job == /monitor/job
+2026-01-06 20:40:58,131 - web_automation - INFO - assertions.py:14 - 断言成功: /monitor/online == /monitor/online
+2026-01-06 20:40:58,134 - web_automation - INFO - conftest.py:42 - 关闭 chrome 浏览器驱动
+2026-01-06 20:40:58,134 - web_automation - INFO - conftest.py:42 - 关闭 chrome 浏览器驱动
+2026-01-06 20:40:58,215 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:40:58,215 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:40:59,181 - web_automation - INFO - conftest.py:38 - chrome 浏览器驱动初始化完成
+2026-01-06 20:40:59,401 - web_automation - INFO - conftest.py:38 - chrome 浏览器驱动初始化完成
+2026-01-06 20:40:59,508 - web_automation - INFO - base_page.py:86 - 打开页面：http://localhost:1024/login?redirect=%2Findex
+2026-01-06 20:40:59,514 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:40:59,521 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='账号']")
+2026-01-06 20:40:59,587 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='账号']")中输入文本：JJ202881
+2026-01-06 20:40:59,592 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='密码']")
+2026-01-06 20:40:59,650 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='密码']")中输入文本：212313
+2026-01-06 20:40:59,679 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//button[@class='el-button el-button--primary el-button--medium']")
+2026-01-06 20:40:59,681 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:40:59,776 - web_automation - INFO - base_page.py:86 - 打开页面：http://localhost:1024/login?redirect=%2Findex
+2026-01-06 20:40:59,781 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:40:59,787 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='账号']")
+2026-01-06 20:40:59,852 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='账号']")中输入文本：admin
+2026-01-06 20:40:59,857 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='密码']")
+2026-01-06 20:40:59,879 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='密码']")中输入文本：admin
+2026-01-06 20:40:59,906 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//button[@class='el-button el-button--primary el-button--medium']")
+2026-01-06 20:40:59,908 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:00,685 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:41:00,691 - web_automation - INFO - base_page.py:261 - 当前页面URL：http://localhost:1024/login?redirect=%2Findex
+2026-01-06 20:41:00,695 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:00,705 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//p[@class='el-message__content']")
+2026-01-06 20:41:00,715 - web_automation - INFO - base_page.py:166 - 成功获取元素('xpath', "//p[@class='el-message__content']")的文本：用户不存在/密码错误
+2026-01-06 20:41:00,716 - web_automation - INFO - assertions.py:14 - 断言成功: 用户不存在/密码错误 == 用户不存在/密码错误
+2026-01-06 20:41:00,811 - web_automation - INFO - base_page.py:86 - 打开页面：http://localhost:1024/login?redirect=%2Findex
+2026-01-06 20:41:00,813 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:00,817 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='账号']")
+2026-01-06 20:41:00,836 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='账号']")中输入文本：admin
+2026-01-06 20:41:00,846 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='密码']")
+2026-01-06 20:41:00,871 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='密码']")中输入文本：ADmin123
+2026-01-06 20:41:00,903 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//button[@class='el-button el-button--primary el-button--medium']")
+2026-01-06 20:41:00,913 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:41:00,914 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:00,915 - web_automation - INFO - base_page.py:261 - 当前页面URL：http://localhost:1024/login?redirect=%2Findex
+2026-01-06 20:41:00,916 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:00,920 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//p[@class='el-message__content']")
+2026-01-06 20:41:00,924 - web_automation - INFO - base_page.py:166 - 成功获取元素('xpath', "//p[@class='el-message__content']")的文本：用户不存在/密码错误
+2026-01-06 20:41:00,924 - web_automation - INFO - assertions.py:14 - 断言成功: 用户不存在/密码错误 == 用户不存在/密码错误
+2026-01-06 20:41:01,018 - web_automation - INFO - base_page.py:86 - 打开页面：http://localhost:1024/login?redirect=%2Findex
+2026-01-06 20:41:01,020 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:01,023 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='账号']")
+2026-01-06 20:41:01,056 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='账号']")中输入文本：admin
+2026-01-06 20:41:01,059 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='密码']")
+2026-01-06 20:41:01,089 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='密码']")中输入文本：admin123
+2026-01-06 20:41:01,123 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//button[@class='el-button el-button--primary el-button--medium']")
+2026-01-06 20:41:01,124 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:01,920 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:41:01,925 - web_automation - INFO - base_page.py:261 - 当前页面URL：http://localhost:1024/login?redirect=%2Findex
+2026-01-06 20:41:01,929 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:01,935 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//p[@class='el-message__content']")
+2026-01-06 20:41:01,941 - web_automation - INFO - base_page.py:166 - 成功获取元素('xpath', "//p[@class='el-message__content']")的文本：用户不存在/密码错误
+2026-01-06 20:41:01,942 - web_automation - INFO - assertions.py:14 - 断言成功: 用户不存在/密码错误 == 用户不存在/密码错误
+2026-01-06 20:41:01,943 - web_automation - INFO - conftest.py:42 - 关闭 chrome 浏览器驱动
+2026-01-06 20:41:02,020 - web_automation - INFO - conftest.py:28 - 开始初始化 chrome 浏览器驱动
+2026-01-06 20:41:02,129 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:41:02,131 - web_automation - INFO - base_page.py:261 - 当前页面URL：http://localhost:1024/index
+2026-01-06 20:41:02,131 - web_automation - INFO - assertions.py:14 - 断言成功: /index == /index
+2026-01-06 20:41:02,131 - web_automation - INFO - conftest.py:42 - 关闭 chrome 浏览器驱动
+2026-01-06 20:41:02,772 - web_automation - INFO - conftest.py:38 - chrome 浏览器驱动初始化完成
+2026-01-06 20:41:03,139 - web_automation - INFO - base_page.py:86 - 打开页面：http://localhost:1024/login?redirect=%2Findex
+2026-01-06 20:41:03,144 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:03,153 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='账号']")
+2026-01-06 20:41:03,220 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='账号']")中输入文本：admin
+2026-01-06 20:41:03,225 - web_automation - INFO - base_page.py:103 - 成功找到元素：('xpath', "//input[@placeholder='密码']")
+2026-01-06 20:41:03,251 - web_automation - INFO - base_page.py:151 - 成功在元素('xpath', "//input[@placeholder='密码']")中输入文本：admin123
+2026-01-06 20:41:03,281 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//button[@class='el-button el-button--primary el-button--medium']")
+2026-01-06 20:41:03,283 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:04,288 - web_automation - INFO - base_page.py:306 - 已暂停1秒
+2026-01-06 20:41:04,295 - web_automation - INFO - base_page.py:261 - 当前页面URL：http://localhost:1024/index
+2026-01-06 20:41:04,300 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:04,344 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//div[contains(@class,'el-submenu__title') and contains(.//span,'系统管理')]")
+2026-01-06 20:41:04,345 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:04,907 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//li[@role='menuitem']//span[contains(text(),'用户管理')]")
+2026-01-06 20:41:09,912 - web_automation - INFO - base_page.py:306 - 已暂停5秒
+2026-01-06 20:41:09,919 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:09,961 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//div[contains(@class,'el-submenu__title') and contains(.//span,'系统管理')]")
+2026-01-06 20:41:09,965 - web_automation - INFO - base_page.py:294 - 页面已完全加载
+2026-01-06 20:41:09,987 - web_automation - INFO - base_page.py:140 - 成功点击元素：('xpath', "//li[@role='menuitem']//span[contains(text(),'用户管理')]")
+2026-01-06 20:41:14,992 - web_automation - INFO - base_page.py:306 - 已暂停5秒
+2026-01-06 20:41:14,996 - web_automation - INFO - conftest.py:42 - 关闭 chrome 浏览器驱动
